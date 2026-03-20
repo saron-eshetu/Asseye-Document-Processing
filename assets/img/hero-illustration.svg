@@ -1,0 +1,48 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="180" y1="90" x2="1020" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D5BFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#2B7CFF" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="260" y1="120" x2="980" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="900" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="30" stdDeviation="50" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="900" rx="40" fill="#0B1220" fill-opacity="0"/>
+
+  <g filter="url(#shadow)">
+    <path d="M210 170C210 131.34 241.34 100 280 100H920C958.66 100 990 131.34 990 170V730C990 768.66 958.66 800 920 800H280C241.34 800 210 768.66 210 730V170Z" fill="url(#g2)" stroke="rgba(255,255,255,0.12)"/>
+
+    <path d="M270 220C270 195.147 290.147 175 315 175H760C784.853 175 805 195.147 805 220V610C805 634.853 784.853 655 760 655H315C290.147 655 270 634.853 270 610V220Z" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.14)"/>
+
+    <path d="M320 260H640" stroke="rgba(232,238,252,0.7)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M320 300H600" stroke="rgba(232,238,252,0.45)" stroke-width="12" stroke-linecap="round"/>
+
+    <g opacity="0.95">
+      <path d="M870 290C870 256.863 896.863 230 930 230H950C983.137 230 1010 256.863 1010 290V560C1010 593.137 983.137 620 950 620H930C896.863 620 870 593.137 870 560V290Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+      <circle cx="940" cy="305" r="16" fill="url(#g1)"/>
+      <path d="M905 355H975" stroke="rgba(232,238,252,0.5)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M905 395H965" stroke="rgba(232,238,252,0.35)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M905 435H970" stroke="rgba(232,238,252,0.35)" stroke-width="10" stroke-linecap="round"/>
+      <path d="M905 485H960" stroke="rgba(232,238,252,0.28)" stroke-width="10" stroke-linecap="round"/>
+    </g>
+
+    <g>
+      <path d="M360 720C360 676.922 394.922 642 438 642H730C773.078 642 808 676.922 808 720V748C808 791.078 773.078 826 730 826H438C394.922 826 360 791.078 360 748V720Z" fill="rgba(29,91,255,0.13)" stroke="rgba(43,124,255,0.3)"/>
+      <circle cx="430" cy="734" r="18" fill="url(#g1)"/>
+      <path d="M470 726H710" stroke="rgba(232,238,252,0.55)" stroke-width="12" stroke-linecap="round"/>
+      <path d="M470 762H650" stroke="rgba(232,238,252,0.35)" stroke-width="12" stroke-linecap="round"/>
+    </g>
+
+    <g opacity="0.8">
+      <circle cx="195" cy="300" r="24" fill="rgba(43,124,255,0.22)"/>
+      <circle cx="1040" cy="170" r="18" fill="rgba(29,91,255,0.18)"/>
+      <circle cx="1045" cy="720" r="22" fill="rgba(43,124,255,0.20)"/>
+    </g>
+  </g>
+</svg>

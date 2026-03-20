@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asseye Document Processing | Service Request</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Home">
+        <span class="brand-logo-wrap">
+          <img class="brand-logo" src="Images/asseye_logo.png" alt="Asseye Document Processing logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Asseye Document</span>
+          <span class="brand-subtitle">Processing</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="services.html">Service</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="btn btn-primary nav-cta" href="services.html">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <h1>Service Request</h1>
+          <p class="lead">Fill out the form and we’ll contact you with next steps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <div class="panel">
+          <h2>Apply Now</h2>
+          <p class="muted">Fields marked required must be completed.</p>
+
+          <form class="form" data-request-form>
+            <div class="grid-2">
+              <label class="field">
+                <span class="label">Service <span class="req">*</span></span>
+                <select name="service" required data-service-select>
+                  <option value="" selected disabled>Select a service</option>
+                  <option>Ethiopian Passport Renewal</option>
+                  <option>Authentication Service</option>
+                  <option>Power of Attorney</option>
+                  <option>Consultation Service</option>
+                  <option>Ethiopian Origin ID (Yellow Card)</option>
+                  <option>Laissez-Passer (One way travel)</option>
+                  <option>Tin#</option>
+                  <option>Visa</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <label class="field" data-other-service-field hidden>
+                <span class="label">Other Service (describe)</span>
+                <input name="otherService" type="text" />
+              </label>
+
+              <label class="field">
+                <span class="label">Full Name <span class="req">*</span></span>
+                <input name="fullName" type="text" autocomplete="name" required />
+              </label>
+
+              <label class="field">
+                <span class="label">Phone <span class="req">*</span></span>
+                <input name="phone" type="tel" autocomplete="tel" required />
+              </label>
+
+              <label class="field">
+                <span class="label">Email</span>
+                <input name="email" type="email" autocomplete="email" />
+              </label>
+
+              <label class="field">
+                <span class="label">Preferred Contact Method</span>
+                <select name="contactMethod">
+                  <option>Phone</option>
+                  <option>Email</option>
+                  <option>WhatsApp</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="panel" data-service-fee-panel hidden>
+              <h3>Service Fee Required</h3>
+              <p class="muted">For Ethiopian Passport Renewal, Ethiopian Origin ID, and Power of Attorney requests, a <strong>$100 service fee</strong> is required to begin the process.</p>
+
+              <div class="grid-2">
+                <label class="field">
+                  <span class="label">Preferred Date (Mon–Fri) <span class="req">*</span></span>
+                  <input name="preferredDate" type="date" data-preferred-date />
+                </label>
+
+                <label class="field">
+                  <span class="label">Preferred Time (10:00 AM – 5:00 PM) <span class="req">*</span></span>
+                  <input name="preferredTime" type="time" step="900" data-preferred-time />
+                  <span class="fineprint" data-preferred-time-display hidden></span>
+                </label>
+              </div>
+
+              <p class="fineprint">The preferred date and time are not guaranteed. We will confirm your appointment after you pay the service fee.</p>
+              <p class="fineprint">Embassy fee is paid with your card when we process the service.</p>
+
+              <div class="grid-2">
+                <a class="btn btn-primary btn-block" href="#" data-square-checkout-link>Pay $100 Service Fee</a>
+                <div class="info-box" data-payment-status>
+                  <div class="info-title">Payment Status</div>
+                  <div class="info-text" data-payment-status-text>Not paid</div>
+                </div>
+              </div>
+
+              <p class="form-success" data-payment-error hidden>Please choose a valid Monday–Friday date and a time between 10:00 AM and 5:00 PM.</p>
+            </div>
+
+            <label class="field">
+              <span class="label">Notes</span>
+              <textarea name="notes" rows="6" placeholder="Add any details that will help us understand your request."></textarea>
+            </label>
+
+            <button class="btn btn-primary btn-block" type="submit" data-request-submit>Submit Request</button>
+            <p class="form-success" data-form-success hidden>Your request was submitted (demo). We will contact you soon.</p>
+          </form>
+
+          <div class="fineprint">
+            By submitting, you confirm the information provided is accurate.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Asseye Document Processing</div>
+        <div class="muted">Document service requests made simple.</div>
+      </div>
+      <div class="footer-links">
+        <a href="services.html">Service</a>
+        <a href="request.html">Service Request</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
